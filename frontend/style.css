@@ -1,0 +1,165 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* CENTERING */
+.container {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.weather-card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px);
+  padding: 45px;
+  width: 460px;              /* ⬅️ BIGGER */
+  border-radius: 24px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  text-align: center;
+}
+
+
+/* TITLE */
+.title {
+  font-size: 36px;           /* ⬅️ Bigger */
+  margin-bottom: 10px;
+}
+
+
+/* SEARCH */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 12px;
+}
+
+.search-box button {
+  padding: 14px 18px;
+  font-size: 17px;
+  border-radius: 12px;
+}
+
+
+.search-box button:hover {
+  background: #e2e2e2;
+}
+
+/* WEATHER DATA */
+.weather h2 {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+
+.weather p {
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+
+.hint {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+/* WEATHER BACKGROUNDS */
+.sunny {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+.cloudy {
+  background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+}
+
+.rainy {
+  background: linear-gradient(135deg, #4b79a1, #283e51);
+}
+
+.snowy {
+  background: linear-gradient(135deg, #e6dada, #274046);
+}
+
+.thunder {
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.foggy {
+  background: linear-gradient(135deg, #757f9a, #d7dde8);
+}
+
+/* BACKGROUND SHAPES */
+.bg-shapes {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.bg-shapes span {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  filter: blur(80px);
+  animation: float 10s infinite alternate ease-in-out;
+}
+
+.bg-shapes span:nth-child(1) {
+  top: 10%;
+  left: 15%;
+}
+
+.bg-shapes span:nth-child(2) {
+  top: 50%;
+  left: 70%;
+  width: 400px;
+  height: 400px;
+  animation-duration: 14s;
+}
+
+.bg-shapes span:nth-child(3) {
+  top: 75%;
+  left: 25%;
+  width: 250px;
+  height: 250px;
+  animation-duration: 12s;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-40px);
+  }
+}
+
+.tagline {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 28px;
+}
+
