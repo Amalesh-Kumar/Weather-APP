@@ -19,7 +19,7 @@ async function getWeather(city) {
   try {
     const apiKey = "2e518db4987668886156c9df5d067238";
 
-const response = await fetch(
+    const response = await fetch(
   `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`
 );
 
