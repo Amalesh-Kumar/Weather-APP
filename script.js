@@ -17,9 +17,11 @@ async function getWeather(city) {
   weatherDiv.innerHTML = "<p>Loading...</p>";
 
   try {
-    const response = await fetch(
-      `http://localhost:3000/weather?city=${city}`
-    );
+    const apiKey = "2e518db4987668886156c9df5d067238";
+
+const response = await fetch(
+  `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`
+);
 
     const data = await response.json();
     updateBackground(data.weather[0].main);
